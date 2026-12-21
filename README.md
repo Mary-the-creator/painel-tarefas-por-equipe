@@ -26,4 +26,4 @@ Platform Analytics · sc_task · Filtros de dashboard
 ## Neste repositório
 - `prototipo.html`: protótipo navegável no navegador (baixe e abra)
 
-> Projeto desenvolvido na Agro Amazônia. Telas recriadas para portfólio, com a identidade da empresa e dados fictícios; trechos de código, quando há, foram reescritos e resumidos e não são o código de produção.
+> Projeto desenvolvido na Agro Amazônia. Telas recriadas para portfólio no padrão visual do ConectAA, com dados fictícios; trechos de código, quando há, foram reescritos e resumidos e não são o código de produção.
